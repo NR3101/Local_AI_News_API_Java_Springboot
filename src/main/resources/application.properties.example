@@ -1,0 +1,12 @@
+spring.application.name=ai-news-app
+
+# News API Config
+news.api.base.url=https://newsapi.org/v2
+news.api.key=YOUR_NEWS_API_KEY_HERE
+news.api.default.country=us
+news.api.url.content.top.headlines=/top-headlines
+
+# Ollama Config
+ollama.base.url=http://localhost:11434/api/generate
+ollama.mistral.model=mistral:7b
+
